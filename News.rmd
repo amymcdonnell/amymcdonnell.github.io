@@ -13,6 +13,12 @@ output: html_document
 
 -----
 
+# 2026
+
+*New York Times*, [9 Ways to Take Care of Your Mental Health in 2026](https://www.nytimes.com/2025/12/30/well/mind/brain-mental-health-tips.html)
+
+-----
+
 # 2025
 
 *The Washington Post*, [School Offers Hikes Instead of Detention. Teachers Are Seeing Results.](https://www.washingtonpost.com/lifestyle/2025/10/08/maine-high-school-hiking-detention/)
