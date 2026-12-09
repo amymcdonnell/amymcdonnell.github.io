@@ -9,10 +9,10 @@ navbar:
     - text: "Media"
       href: News.html 
   right: 
-    - { icon: "fa-envelope-open-o", href: mailto:<amy.mcdonnell@utah.edu>}
-    - { icon: "fa-google", href: "https://scholar.google.com/citations?user=S5XTiAMAAAAJ&hl=en&oi=ao"} #figure out a google scholar icon
-    - { icon: "fa-user-circle", href: "https://www.researchgate.net/profile/Amy_Mcdonnell3"} #figure out a research gate icon
-    - { icon: "fa-linkedin", href: "https://www.linkedin.com/in/amy-mcdonnell-phd-51902b98/"}
+    - { icon: "far fa-envelope-open", href: "mailto:amy.mcdonnell@utah.edu" }
+    - { icon: "fab fa-google", href: "https://scholar.google.com/citations?user=S5XTiAMAAAAJ&hl=en&oi=ao" }
+    - { icon: "fab fa-researchgate", href: "https://www.researchgate.net/profile/Amy_Mcdonnell3" }
+    - { icon: "fab fa-linkedin", href: "https://www.linkedin.com/in/amy-mcdonnell-phd-51902b98/" }
     
 output:
   html_document:
