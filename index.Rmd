@@ -1,9 +1,13 @@
 ---
 title: "<center>Amy S. McDonnell, PhD"
+output: pdf_document
 ---
-
 <center> <img src="Images/AmyMcDonnell.jpg" width="400" style="border: 1px solid black">
 
-<center> Assistant Professor of Cognitive Neuroscience | Department of Psychology | Colorado State University
+<center> Assistant Professor of Cognitive Neuroscience 
+
+Department of Psychology | Molecular, Cellular, and Integrative Neurosciences (MCIN) Program 
+
+Colorado State University
 
 amy.mcdonnell@colostate.edu</div>

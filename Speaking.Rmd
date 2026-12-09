@@ -1,0 +1,41 @@
+---
+title: " "
+output: html_document
+---
+
+# Overview
+
+I regularly partake in speaking engagements (both in-person and remotely) about the benefits of nature for the brain, body, mental health and well-being, drawing on a decade of experience as a researcher in this field. I have given talks at diverse events spanning biology symposiums at Procter & Gamble, educator workshops through the American Public Gardens Association, and at academic institutions across the globe. If you're planning an event and think I would be a good fit, please don't hesitate to get in touch.
+
+<center><img src="Images/suwa.png" style="width:15%"> <img src="Images/p&g.jpg" style="width:15%"> <img src="Images/rbg.png" style="width:15%"> <img src="Images/hydrow.png" style="width:15%"> <img src="Images/VBGA.png" style="width:20%"> <img src="Images/APGA.jpg" style="width:20%"> <img src="Images/uw.jpeg" style="width:20%"> <img src="Images/hfes.png" style="width:20%"> 
+
+# Prior Engagements
+
+**86th Midwest Fish & Wildlife Conference, [Plenary Speaker]**, 2026, Fort Wayne, Indiana, *Talk Title:* "Your Brain on Nature"
+
+**3rd EAI International Conference on Security and Privacy in Cyber-Physical Systems and Smart Vehicles, [Keynote Speaker]**, 2025, Salt Lake City, Utah, *Talk Title:* "Modeling Driver Attention in Smart Vehicles Using Real-world Neuroscience"
+
+**Human Factors and Ergonomics Society, Jerome H. Ely Award Recipient Lecture, [Keynote Speaker]**, 2025, Remote Presentation, *Talk Title:* "This is Your Brain on Autopilot"
+
+**Vancouver Botanical Gardens Association: Teacher Series**, 2025, Remote Presentation, *Talk Title:* "Your Brain on Nature"
+
+**Northwest Nature and Health Symposium**, 2025, Seattle, Washington, *Talk Title:* "Using neuroscience methods to understand the influence of nature on the brain"
+
+**Procter & Gamble Human Biology Symposium**, 2025, Cincinnati, Ohio, *Talk Title:* "This is your brain on nature: The influence of exposure to nature on cognition"
+
+**Vancouver Botanical Gardens Association**, 2025, Remote Presentation, *Talk Title:* "Your Brain in Nature"
+
+**Center for Native Excellence and Tribal Engagement**, 2024, Salt Lake City, Utah, *Talk Title:* "The impact of nature on physical and mental health"
+
+**American Public Gardens Association: Education Symposium [Keynote Speaker]**, 2024, Salt Lake City, Utah, *Talk Title:* "This is your brain on nature: The influence of exposure to natural environments on cognition"	
+
+**Hydrow**, 2024, Boston, Massachusettes, *Talk Title:* "Nature, Cognition, and the Brain"
+
+**Red Butte Garden**, 2024, Salt Lake City, Utah, *Talk Title:* "Environmental Neuroscience at Red Butte Garden"
+
+**Macquarie University**, 2023, Remote Presentation, *Talk Title:* "Nature on the Brain"
+
+**Southern Utah Wilderness Alliance**, 2020, Remote Presentation, *Talk Title:* "Nature in the Time of COVID-19"
+
+
+
